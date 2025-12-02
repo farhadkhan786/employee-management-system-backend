@@ -19,7 +19,7 @@ const yoga = createYoga({
     return createContext(request);
   },
   cors: {
-    origin: ["http://localhost:3000"],
+    origin: ["http://localhost:3000", "https://employee-management-system-backend-x01b.onrender.com"],
     credentials: true,
   },
   landingPage: false,
